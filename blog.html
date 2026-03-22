@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sovereign Insights | Perspectives on AI and Business Strategy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#f9f9fb",
+              "on-primary-fixed": "#001b3d",
+              "tertiary-fixed": "#e4e2e2",
+              "secondary-fixed": "#ffe088",
+              "surface-variant": "#e2e2e4",
+              "surface-container-highest": "#e2e2e4",
+              "inverse-on-surface": "#f0f0f2",
+              "on-secondary-fixed-variant": "#574500",
+              "tertiary": "#090a0a",
+              "primary-fixed": "#d6e3ff",
+              "secondary-fixed-dim": "#e9c349",
+              "on-primary-container": "#708ab5",
+              "primary": "#000a1e",
+              "on-background": "#1a1c1d",
+              "on-error": "#ffffff",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#464747",
+              "outline": "#74777f",
+              "error": "#ba1a1a",
+              "primary-container": "#002147",
+              "inverse-primary": "#aec7f6",
+              "surface-tint": "#465f88",
+              "background": "#f9f9fb",
+              "primary-fixed-dim": "#aec7f6",
+              "surface": "#f9f9fb",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "inverse-surface": "#2f3132",
+              "on-surface-variant": "#44474e",
+              "surface-dim": "#d9dadc",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1a1c1d",
+              "on-secondary-fixed": "#241a00",
+              "on-tertiary-container": "#898888",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed": "#1b1c1c",
+              "tertiary-container": "#212121",
+              "surface-container-high": "#e8e8ea",
+              "surface-container-low": "#f3f3f5",
+              "secondary-container": "#fed65b",
+              "surface-container": "#eeeef0",
+              "outline-variant": "#c4c6cf",
+              "secondary": "#735c00",
+              "on-secondary-container": "#745c00",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#2d476f"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .gold-dust-gradient {
+            background: linear-gradient(135deg, #735c00 0%, #e9c349 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-800/20 shadow-sm dark:shadow-none duration-300 ease-in-out">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-serif font-bold text-slate-900 dark:text-slate-50 font-headline tracking-tight">
+                Sovereign Consultant
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-serif tracking-tight text-lg">
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-300" href="index.html">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-300" href="services.html">Services</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-300" href="academy.html">Academy</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-300" href="portfolio.html">Portfolio</a>
+<a class="text-amber-600 dark:text-amber-400 font-semibold border-b-2 border-amber-500 duration-300" href="blog.html">Blog</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-300" href="contact.html">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary px-6 py-2.5 rounded-sm font-medium tracking-wide hover:bg-primary transition-all duration-300">
+                Initiate Strategy
+            </button>
+</div>
+</nav>
+<main class="pt-24 pb-20">
+<!-- Header Section -->
+<header class="max-w-7xl mx-auto px-8 py-16 text-center">
+<span class="label-sm uppercase tracking-[0.2em] text-secondary font-semibold mb-4 block">Executive Intelligence</span>
+<h1 class="text-5xl md:text-6xl font-headline font-bold text-on-surface tracking-tighter mb-6 max-w-4xl mx-auto leading-tight">
+                Sovereign Insights: Perspectives on AI and Business Strategy
+            </h1>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto font-light leading-relaxed">
+                Strategic frameworks and deep-dives into the intersection of cognitive automation and global leadership.
+            </p>
+</header>
+<!-- Featured Article Hero -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="relative group grid md:grid-cols-12 gap-0 overflow-hidden rounded-lg bg-surface-container shadow-sm">
+<div class="md:col-span-7 relative h-[400px] md:h-[600px] overflow-hidden">
+<img alt="Future Leadership" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Professional executive overlooking a modern cityscape at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeVTG0-2EnZj50FOmkagdploeff7k7Y4fD35tP3GdOBc6vo2YHEr3AqWoH_nrQ2Zcado0cC-_trF1Umn-1LUg4xBHUCjRctayRMFPUC8BHxCRfGKov-VHILvZrAghp-nIzByr6BB-jfvUdv0A4nj5AFUm4YXAN0j1pqcZxYsVcjas3_bdbPIUrBAuBLktUm-9JwcKgq-vyGaUYESXTu81vYvsg7q0rkQm6C0k6pHhAUs4bij4zV70guWVj4XrFnudtSDpcKsWd29A"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/40 to-transparent"></div>
+</div>
+<div class="md:col-span-5 p-12 flex flex-col justify-center bg-surface-container-lowest">
+<span class="label-sm text-secondary font-bold tracking-widest mb-4">FEATURED ANALYSIS</span>
+<h2 class="text-4xl font-headline font-bold text-primary leading-tight mb-6">
+                        The Future of AI in Modern Leadership
+                    </h2>
+<p class="text-on-surface-variant mb-8 line-clamp-3 font-light leading-relaxed">
+                        In an era where algorithmic precision meets human intuition, how must the modern executive evolve? Exploring the symbiotic relationship between human strategy and machine intelligence.
+                    </p>
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">By Sovereign Editor</p>
+<p class="text-xs text-on-surface-variant">12 Min Read • March 2024</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all duration-300" href="#">
+                        Read Full Strategy <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Main Content Area: Bento Grid Layout -->
+<section class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-4 gap-8">
+<!-- Tags & Filters Sidebar -->
+<aside class="lg:col-span-1 space-y-12">
+<div>
+<h3 class="label-sm text-on-surface-variant tracking-[0.15em] font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">label</span> STRATEGIC TAGS
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-surface-container text-on-surface-variant text-xs font-semibold rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors cursor-pointer">Leadership</span>
+<span class="px-4 py-2 bg-surface-container text-on-surface-variant text-xs font-semibold rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors cursor-pointer">Innovation</span>
+<span class="px-4 py-2 bg-surface-container text-on-surface-variant text-xs font-semibold rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors cursor-pointer">Berlin Business</span>
+<span class="px-4 py-2 bg-surface-container text-on-surface-variant text-xs font-semibold rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors cursor-pointer">International Growth</span>
+<span class="px-4 py-2 bg-surface-container text-on-surface-variant text-xs font-semibold rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors cursor-pointer">Automation</span>
+<span class="px-4 py-2 bg-surface-container text-on-surface-variant text-xs font-semibold rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors cursor-pointer">Data Privacy</span>
+</div>
+</div>
+<!-- Newsletter Signup -->
+<div class="p-8 bg-primary-container text-on-primary rounded-lg relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-2xl font-headline font-bold mb-4">Subscribe to Strategic Weekly</h3>
+<p class="text-on-primary-container text-sm mb-6 leading-relaxed">
+                            Bespoke insights on AI and global business trends delivered directly to your executive inbox.
+                        </p>
+<form class="space-y-4">
+<input class="w-full bg-white/10 border-b border-outline-variant/30 text-white placeholder:text-on-primary-container focus:border-secondary transition-colors py-3 text-sm focus:ring-0" placeholder="Professional Email" type="email"/>
+<button class="w-full gold-dust-gradient text-on-secondary-fixed font-bold py-3 rounded-sm text-sm hover:opacity-90 transition-opacity">
+                                Join The Inner Circle
+                            </button>
+</form>
+</div>
+<!-- Abstract texture background -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full -mr-16 -mt-16 blur-3xl"></div>
+</div>
+</aside>
+<!-- Article List (Cards) -->
+<div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-shadow duration-500 flex flex-col border border-outline-variant/10">
+<div class="h-56 overflow-hidden relative">
+<img alt="AI Tools" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Abstract visualization of neural networks and glowing data nodes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2dusF3LCWXDWgebr6uj4nfY93wN5-rcisgrf1CwREAovoNt45XhlzLvJQBrhggNQO_qwYe7_yQsLl1p-AutGDLpYJNblh8DdEkH_cx4upzyZo1MpdnK4gw5K90W8uLpeE-s1pg-lmcBtmxEOpFKYm4wXv1c5BPU9indbu2C2Pxuu5UgZsMpxratOrjJPT1aXdcNV3JbMw9-Pr6zteuo6Pxxw_Oj0pqm13q1fF2hwr-Mp7J_7sfnikKJUAHMnqJiWKF92Fl-9UeQE"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur-sm text-primary text-[10px] font-bold tracking-[0.2em] px-3 py-1 rounded-sm uppercase">AI Tools</span>
+</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="text-xl font-headline font-bold text-on-surface mb-3 group-hover:text-secondary transition-colors">
+                            The 2024 AI Stack for Small Enterprises
+                        </h4>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3 leading-relaxed">
+                            Beyond LLMs: Selecting the right automation engine to scale operations without ballooning overhead.
+                        </p>
+<div class="mt-auto flex justify-between items-center">
+<span class="text-xs text-outline font-medium tracking-wider">MAR 14, 2024</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">open_in_new</span>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-shadow duration-500 flex flex-col border border-outline-variant/10">
+<div class="h-56 overflow-hidden relative">
+<img alt="German Market" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Modern architecture of a Berlin office building reflecting the sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKsEQ-fZXrUCnbLbEBrlZHbbSOLHv9tmAjIx7MdaB0phbiS7eibblQfa1a4KbFE6b0osBfKPgVkFecOlQax-J3jUFrk_0fun8fxU2JSjsK9qgm1qMr1-pCH-Aq0xiRKgC-cuIH_PRqF-Oz6Cfk6LPrlSKG3z9PM0MvaRtlVwPX9pHMmzEj3bQ65EGvdQRB8zD4OKN67QaRjphtRnBuFSpzkIXFr9yquYf82ODpouwHOpzcmXwLR5RgZmXXEeZm-jsYeVmd4YgVmmM"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur-sm text-primary text-[10px] font-bold tracking-[0.2em] px-3 py-1 rounded-sm uppercase">German Market Trends</span>
+</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="text-xl font-headline font-bold text-on-surface mb-3 group-hover:text-secondary transition-colors">
+                            Mittelstand vs. Machine: Digital Evolution in Germany
+                        </h4>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3 leading-relaxed">
+                            How traditional German engineering firms are integrating AI while maintaining strict data sovereignty.
+                        </p>
+<div class="mt-auto flex justify-between items-center">
+<span class="text-xs text-outline font-medium tracking-wider">MAR 10, 2024</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">open_in_new</span>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-shadow duration-500 flex flex-col border border-outline-variant/10">
+<div class="h-56 overflow-hidden relative">
+<img alt="Strategy Tips" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a high-end watch and executive stationery on a desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAuDseN6P514kLBPuYzx6HDfkmfABnqIKYOHury0nLFHQ7AAlCNsRwR2TJXwLJ9MHeol9q5J5UDI4M0LSvGt5vjrw1mIf7IxJGmQRWtHlS1x-XltaQ4QAhaPjlmSpwHtXWvQZP1_jzCwDym_33VINSh3sGlAFUSLmlb7WpUjS9lV2THHLPUzucvM18hEXD5BsZWSs1tlcFBpeMqcgsCeRjMz7_iksLzvW8PdpaQPUnQrgTd4_ugOhO5pK_AJzqXwEF5h0R3O6D2YI"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur-sm text-primary text-[10px] font-bold tracking-[0.2em] px-3 py-1 rounded-sm uppercase">Strategy Tips</span>
+</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="text-xl font-headline font-bold text-on-surface mb-3 group-hover:text-secondary transition-colors">
+                            Designing a Three-Tier AI Strategy
+                        </h4>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3 leading-relaxed">
+                            A pragmatic framework for CEOs to categorize AI investments into immediate wins, structural shifts, and moonshots.
+                        </p>
+<div class="mt-auto flex justify-between items-center">
+<span class="text-xs text-outline font-medium tracking-wider">MAR 05, 2024</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">open_in_new</span>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-shadow duration-500 flex flex-col border border-outline-variant/10">
+<div class="h-56 overflow-hidden relative">
+<img alt="Growth" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Global connectivity map with lines across continents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz87qlk0vjpPDQv7dBQPM-Jk-JNRwBsXux8Wgcxr2pKNoElE5Z8u3vj647p6vykpBkpmMj0UHBrKco72hMYKPwAUDIqCcydY3ldBT1zzdpU5s4pUSJW-hgoe6JCvfWyctSetQUK2MQFlk6qgH-KmFwfr1meFKFyEwlH7n4s-Bwv8_7RVW2OEiJMU9VmPqXNLVEsP7_xVgFerkqWplcHjeNDoEcJumtVP-Stuj43Wi0eC10Ff4UG_N3nPvSCIOtrOeF0mP1zDi1Yt0"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur-sm text-primary text-[10px] font-bold tracking-[0.2em] px-3 py-1 rounded-sm uppercase">Strategy Tips</span>
+</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="text-xl font-headline font-bold text-on-surface mb-3 group-hover:text-secondary transition-colors">
+                            Scaling Across Borders in the Age of AI
+                        </h4>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3 leading-relaxed">
+                            How language models and cultural intelligence tools are lowering the barriers to international market entry.
+                        </p>
+<div class="mt-auto flex justify-between items-center">
+<span class="text-xs text-outline font-medium tracking-wider">FEB 28, 2024</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">open_in_new</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Pagination (Tonal Shift) -->
+<div class="max-w-7xl mx-auto px-8 mt-16 flex justify-center">
+<nav class="flex items-center gap-4">
+<button class="p-2 text-outline-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-sm bg-primary text-on-primary font-bold">1</button>
+<button class="w-10 h-10 rounded-sm hover:bg-surface-container-high transition-colors text-on-surface font-medium">2</button>
+<button class="w-10 h-10 rounded-sm hover:bg-surface-container-high transition-colors text-on-surface font-medium">3</button>
+<span class="text-outline-variant px-2">...</span>
+<button class="w-10 h-10 rounded-sm hover:bg-surface-container-high transition-colors text-on-surface font-medium">12</button>
+<button class="p-2 text-outline-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</nav>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 bg-slate-50 dark:bg-slate-900 border-t border-slate-200/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto font-sans text-sm tracking-wide">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-serif font-bold text-slate-800 dark:text-slate-100 mb-6">
+                    Sovereign Consultant
+                </div>
+<p class="text-slate-500 dark:text-slate-400 leading-relaxed max-w-xs">
+                    Advising the next generation of global leaders on the strategic integration of intelligence and ethics.
+                </p>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-50 mb-6 uppercase tracking-widest text-xs">Frameworks</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">Consulting Framework</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">AI Ethics Statement</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">Executive Academy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-50 mb-6 uppercase tracking-widest text-xs">Resources</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">Sovereign Insights</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">Case Studies</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">Whitepapers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-50 mb-6 uppercase tracking-widest text-xs">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white underline decoration-amber-500/50 transition-all duration-200" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-slate-400 text-xs">
+            © 2024 Sovereign Consultant. All Rights Reserved.
+        </div>
+</footer>
+</body></html>
